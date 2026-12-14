@@ -111,3 +111,87 @@ a { text-decoration: none; color: inherit; }
   padding: 12px;
   margin-bottom: 14px;
 }
+/* Animated Side Banner on Home Page */
+.hero-banner-card {
+  position: relative;
+  border-radius: 18px;
+  padding: 12px;
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-top: 5px solid var(--gold);
+  box-shadow: 0 16px 36px rgba(22, 50, 82, 0.14);
+  animation: bannerSlideIn 0.9s ease-out both;
+}
+
+.banner-image-wrap {
+  position: relative;
+  overflow: hidden;
+  border-radius: 12px;
+}
+
+.banner-photo {
+  width: 100%;
+  height: 430px;
+  object-fit: cover;
+  object-position: top center;
+  display: block;
+  animation: gentleZoom 10s ease-in-out infinite alternate;
+}
+
+.floating-badge {
+  position: absolute;
+  background: rgba(255, 255, 255, 0.95);
+  color: var(--navy);
+  font-weight: 700;
+  font-size: 0.82rem;
+  padding: 8px 14px;
+  border-radius: 99px;
+  border-left: 4px solid var(--gold);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12);
+  animation: badgeFloat 3.5s ease-in-out infinite;
+}
+
+.badge-top {
+  top: 16px;
+  left: 16px;
+}
+
+.badge-bottom {
+  bottom: 16px;
+  right: 16px;
+  animation-delay: 1.5s;
+}
+
+/* Services Page Card Images */
+.service-img {
+  width: 100%;
+  height: 210px;
+  object-fit: cover;
+  object-position: top center;
+  border-radius: 10px;
+  margin-bottom: 16px;
+  border: 1px solid var(--border);
+}
+
+/* Keyframe Animations */
+@keyframes bannerSlideIn {
+  from {
+    opacity: 0;
+    transform: translateX(35px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes gentleZoom {
+  from { transform: scale(1); }
+  to { transform: scale(1.06); }
+}
+
+@keyframes badgeFloat {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-6px); }
+}
+
