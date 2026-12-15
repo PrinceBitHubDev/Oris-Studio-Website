@@ -3,8 +3,9 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Oris Clinic and Aesthetics — clinical & aesthetic treatments, IV vitamin drips, facials, and body therapies in Roodepoort." />
   <title>Oris Clinic and Aesthetics | Services</title>
-  <link rel="stylesheet" href="Css Styling.css" />
+  <link rel="stylesheet" href="style.css" />
   <link rel="icon" type="image/png" href="oris-logo.png" />
 </head>
 <body>
@@ -13,7 +14,7 @@
   <header class="site-header">
     <div class="container nav-wrap">
       <a href="index.html" class="brand">
-        <img src="oris-logo.png" alt="Oris Clinic and Aesthetics Logo" class="brand-logo" />
+        <img src="Images/oris-logo.png" alt="Oris Clinic and Aesthetics Logo" class="brand-logo" />
         <div>
           <span class="brand-title">Oris Clinic and Aesthetics</span>
           <span class="brand-sub">Care · Confidence · Transformation</span>
@@ -32,47 +33,74 @@
   <main>
     <section class="page-banner">
       <div class="container">
-        <span class="badge">Our Expertise</span>
+        <span class="badge">Our Services & Pricing</span>
         <h1>Clinical & Aesthetic Services</h1>
-        <p>Contact our team to confirm treatment suitability, pricing, and consultation availability.</p>
+        <p>Professional medical aesthetic treatments and wellness therapies. Select a treatment category below to enquire.</p>
       </div>
     </section>
 
-    <section class="section">
-      <div class="container grid-3">
-        <article class="card service-card">
-          <div class="icon-circle">✚</div>
-          <h3>General Clinic Consultations</h3>
-          <p>Primary health check-ups, wellness screenings, and personalised medical advice in a private setting.</p>
-          <a href="Products.html?enquiry=General+Clinic+Consultation#enquiry-section" class="btn btn-outline">Enquire About Service</a>
+    <section class="section section-soft">
+      <div class="container grid-2">
+        <!-- Card 1: Drips & IV Therapy -->
+        <article class="card flush-card">
+          <img src="Images/iv-wellness-drips.png" alt="Drips and IV Therapy" class="flush-card-img" />
+          <div class="flush-card-body">
+            <div class="service-cat-header">Drips & IV Therapy</div>
+            <ul class="price-list">
+              <li><span>Vitamin Drip</span><strong>R400</strong></li>
+              <li><span>IV Glow Glutathione Drip</span><strong>R700</strong></li>
+              <li><span>Extra IV Glow Drip</span><strong>R800</strong></li>
+              <li><span>Miracle Whitening Drip</span><strong>R1 500</strong></li>
+              <li><span>3 in 1 Whitening Drip</span><strong>R1 100</strong></li>
+            </ul>
+            <a href="Products.html?enquiry=Drips+%26+IV+Therapy#enquiry-section" class="btn btn-navy full-btn">Enquire About Drips & IV</a>
+          </div>
         </article>
 
-        <article class="card service-card">
-          <div class="icon-circle">✧</div>
-          <h3>Facial & Skin Rejuvenation</h3>
-          <p>Targeted skin barrier therapy, hydration facials, and clinical skincare assessments for healthy radiance.</p>
-          <a href="Products.html?enquiry=Facial+and+Skin+Rejuvenation#enquiry-section" class="btn btn-outline">Enquire About Service</a>
+        <!-- Card 2: Skincare Services -->
+        <article class="card flush-card">
+          <img src="Images/facial-rejuvenation.png" alt="Skincare Services" class="flush-card-img" />
+          <div class="flush-card-body">
+            <div class="service-cat-header">Skincare Services</div>
+            <ul class="price-list">
+              <li><span>Deep Facial Cleansing</span><strong>R300</strong></li>
+              <li><span>Microneedling</span><strong>R500</strong></li>
+              <li><span>Algae Peel</span><strong>R550</strong></li>
+              <li><span>BB Glow</span><strong>R500</strong></li>
+            </ul>
+            <a href="Products.html?enquiry=Skincare#enquiry-section" class="btn btn-navy full-btn">Enquire About Skincare</a>
+          </div>
         </article>
 
-        <article class="card service-card">
-          <div class="icon-circle">✦</div>
-          <h3>Aesthetic Injectables & Care</h3>
-          <p>Minimally invasive aesthetic enhancements performed with strict clinical safety and aftercare protocols.</p>
-          <a href="Products.html?enquiry=Aesthetic+Injectables#enquiry-section" class="btn btn-outline">Enquire About Service</a>
+        <!-- Card 3: Other Services -->
+        <article class="card flush-card">
+          <img src="Images/aesthetic-injectables.png" alt="Other Aesthetic Services" class="flush-card-img" />
+          <div class="flush-card-body">
+            <div class="service-cat-header">Other Services</div>
+            <ul class="price-list">
+              <li><span>Teeth Whitening</span><strong>R500</strong></li>
+              <li><span>Skin Tag Removal</span><strong>R500</strong></li>
+              <li><span>Lipo Injections</span><strong>R600</strong></li>
+              <li><span>Body Contouring</span><strong>R500</strong></li>
+              <li><span>Back Deep Cleansing</span><strong>R300</strong></li>
+            </ul>
+            <a href="Products.html?enquiry=Other+Services#enquiry-section" class="btn btn-navy full-btn">Enquire About Service</a>
+          </div>
         </article>
 
-        <article class="card service-card">
-          <div class="icon-circle">◈</div>
-          <h3>IV Vitamin & Wellness Drips</h3>
-          <p>Hydration and nutrient support infusions tailored to energy, recovery, and skin vitality.</p>
-          <a href="Products.html?enquiry=IV+Wellness+Drips#enquiry-section" class="btn btn-outline">Enquire About Service</a>
-        </article>
-
-        <article class="card service-card">
-          <div class="icon-circle">♡</div>
-          <h3>Bespoke Skincare Regimens</h3>
-          <p>One-on-one product matching to pair clinical treatments with daily home skincare essentials.</p>
-          <a href="Products.html" class="btn btn-navy">Browse Products</a>
+        <!-- Card 4: Additional Services -->
+        <article class="card flush-card">
+          <img src="Images/bespoke-skincare.png" alt="Additional Spa and Body Services" class="flush-card-img" />
+          <div class="flush-card-body">
+            <div class="service-cat-header">Additional Services</div>
+            <ul class="price-list">
+              <li><span>Foot Exfoliation</span><strong>R350</strong></li>
+              <li><span>Cellulite Treatment</span><strong>R250</strong></li>
+              <li><span>Butt, Hip, Breast Lifting & Firming</span><strong>R300</strong></li>
+              <li><span>Wood Therapy</span><strong>R500</strong></li>
+            </ul>
+            <a href="Products.html?enquiry=Additional+Services#enquiry-section" class="btn btn-navy full-btn">Enquire About Service</a>
+          </div>
         </article>
       </div>
     </section>
@@ -81,7 +109,6 @@
   <footer class="site-footer">
     <div class="container footer-grid">
       <div>
-        <h4>Contact Or Visit US</h4>
         <h4>Oris Clinic and Aesthetics</h4>
         <p>11 Goldman St, Florida, Roodepoort, 1709</p>
         <p>Phone / WhatsApp: <a href="tel:+27673509533">067 350 9533</a></p>
@@ -96,6 +123,6 @@
     <div class="footer-bottom">© 2026 Oris Clinic and Aesthetics. All rights reserved.</div>
   </footer>
 
-  <script src="JavaScript.js"></script>
+  <script src="script.js"></script>
 </body>
 </html>
