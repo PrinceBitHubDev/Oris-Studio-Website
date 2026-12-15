@@ -204,4 +204,43 @@ a { text-decoration: none; color: inherit; }
   0%, 100% { transform: translateY(0); }
   50% { transform: translateY(-6px); }
 }
+/* Flush Edge-to-Edge Card Layout */
+.flush-card {
+  padding: 0 !important;
+  overflow: hidden;
+  border-radius: 14px;
+  background: var(--white);
+  border: 1px solid var(--border);
+  box-shadow: 0 8px 24px rgba(22, 50, 82, 0.06);
+  display: flex;
+  flex-direction: column;
+}
+
+.flush-card-img {
+  width: 100%;
+  height: 210px;
+  object-fit: cover;
+  object-position: top center;
+  display: block;
+}
+
+.flush-card-body {
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}
+
+.flush-card-body h3 {
+  color: var(--navy);
+  font-size: 1.15rem;
+  margin-bottom: 10px;
+}
+
+.flush-card-body p {
+  color: var(--muted);
+  font-size: 0.94rem;
+  margin-bottom: 18px;
+  flex-grow: 1;
+}
 
