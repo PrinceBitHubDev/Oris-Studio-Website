@@ -7,7 +7,7 @@ const products = [
   ['Aloe Vera.png', 'Aloe Vera', 'Aloe Vera', 100, 'Cooling, ultra-hydrating aloe vera formula to calm irritated skin and lock in moisture.'],
   ['Anua Serum.png', 'Anua Serum', 'Serums', 400, 'Soothing, lightweight facial serum formulated to calm sensitivity and hydrate deeply.'],
   ['CocoNut Charcoal.png', 'CocoNut Charcoal', 'Serums', 100, 'Purifying activated charcoal and coconut blend to draw out impurities and excess oil.'],
-  ['Collagen Face Mask.png', 'Collagen Face Mask', 'Skin Care', 50, 'Deep-conditioning sheet mask enriched with collagen to plump skin and improve elasticity.'],
+  ['Collagen Face Mask.png', 'Collagen Face Mask', 'Other', 50, 'Deep-conditioning sheet mask enriched with collagen to plump skin and improve elasticity.'],
   ['Hibisus Petals.png', 'Hibiscus Petals', 'Other', 80, 'Natural dried hibiscus petals rich in antioxidants for refreshing herbal infusions.'],
   ['Lightening Cream.png', 'Lightening Cream', 'Face', 350, 'Targeted moisturising cream formulated to visibly fade dark spots and even skin tone.'],
   ['Mini Sherebet Scrub.png', 'Mini Sherbet Scrub', 'Scrub', 50, 'Travel-sized exfoliating sherbet body scrub that buffs away dull skin.'],
