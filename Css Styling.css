@@ -644,3 +644,25 @@ border-bottom: 1px solid var(--border);
 display: flex;
 }
 }
+@media (max-width: 768px) {
+  .menu-btn {
+    display: block;
+  }
+
+  .nav-links {
+    display: none;
+    flex-direction: column;
+    position: absolute;
+    top: 76px;
+    left: 0;
+    right: 0;
+    background: var(--white);
+    padding: 20px;
+    border-bottom: 1px solid var(--border);
+    z-index: 200;
+  }
+
+  .nav-links.open {
+    display: flex;
+  }
+}
