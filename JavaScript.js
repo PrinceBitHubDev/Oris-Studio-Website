@@ -1,5 +1,5 @@
 // =====================================================================
-// 1. MOBILE TOGGLE MENU (Runs safely on Home, Services, and Products)
+// 1. MOBILE TOGGLE MENU
 // =====================================================================
 document.addEventListener('DOMContentLoaded', () => {
   const menuBtn = document.getElementById('menuBtn');
@@ -22,7 +22,7 @@ document.addEventListener('DOMContentLoaded', () => {
 });
 
 // =====================================================================
-// 2. WHATSAPP CONFIGURATION (South Africa format: 27 + number without 0)
+// 2. WHATSAPP CONFIGURATION (South Africa: 27 + 673509533)
 // =====================================================================
 const CLINIC_WHATSAPP_NUMBER = '27673509533';
 
@@ -41,7 +41,7 @@ function openWhatsAppEnquiry({ name, email, phone, enquiry_type, message }) {
 }
 
 // =====================================================================
-// 3. PRODUCT CATALOGUE DATA (Matches your exact categories & filenames)
+// 3. PRODUCT CATALOGUE DATA
 // =====================================================================
 const products = [
   { id: 1, image: 'Images/Hip up and Butt Shakes.png', name: 'Weight Gain Shakes', category: 'Gain Weight', price: 200, description: 'Nutritional wellness shake formulated to support healthy weight gain and body curve enhancement.' },
@@ -70,7 +70,7 @@ const products = [
 ];
 
 // =====================================================================
-// 4. SERVICES & PRICING OPTIONS (Matches services.html)
+// 4. SERVICES & PRICING OPTIONS
 // =====================================================================
 const clinicServices = [
   'Drips & IV Therapy: Vitamin Drip (R400)',
@@ -94,7 +94,7 @@ const clinicServices = [
 ];
 
 // =====================================================================
-// 5. RENDER PRODUCTS, FILTERS & ENQUIRY VALIDATION
+// 5. RENDER PRODUCTS, FILTERS & DROPDOWN
 // =====================================================================
 const productGrid = document.getElementById('productGrid');
 const enquirySelect = document.getElementById('enquiryType');
@@ -138,11 +138,13 @@ function renderProducts() {
   const searchTerm = (document.getElementById('searchInput')?.value || '').toLowerCase();
 
   const filtered = products.filter(p => {
-    // Matches exact category OR groups 'Serum' & 'Serums' together smoothly
     const matchesCat =
-      activeCategory === 'All' || p.category.toLowerCase() === activeCategory.toLowerCase() ||
-(activeCategory === 'Serums' && p.category.toLowerCase() === 'serum');
-const matchesSearch = (p.name + ' ' + p.category + ' ' + p.description).toLowerCase().includes(searchTerm);
+      activeCategory === 'All' ||
+      p.category.toLowerCase() === activeCategory.toLowerCase() ||
+      (activeCategory === 'Serums' && p.category.toLowerCase() === 'serum');
+
+    const matchesSearch = (p.name + ' ' + p.category + ' ' + p.description).toLowerCase().includes(searchTerm);
+Use code with caution.
 return matchesCat && matchesSearch;
 });
 if (!filtered.length) {
@@ -172,7 +174,6 @@ messageBox.value = Hi Oris Clinic, I would like to enquire about availability an
 document.getElementById('enquiry-section')?.scrollIntoView({ behavior: 'smooth' });
 document.getElementById('custName')?.focus();
 }
-// Category filter pills & search bar
 document.getElementById('categoryPills')?.addEventListener('click', e => {
 const pill = e.target.closest('.pill');
 if (!pill) return;
@@ -186,7 +187,6 @@ document.getElementById('searchInput')?.addEventListener('input', renderProducts
 // =====================================================================
 const custPhoneInput = document.getElementById('custPhone');
 if (custPhoneInput) {
-// Automatically strip letters/symbols as the user types (allows digits and optional leading +)
 custPhoneInput.addEventListener('input', function () {
 this.value = this.value.replace(/(?!^+)[^\d]/g, '');
 });
@@ -218,29 +218,25 @@ const email = document.getElementById('custEmail').value.trim();
 const phone = document.getElementById('custPhone').value.trim();
 const enquiryType = document.getElementById('enquiryType').value;
 const message = document.getElementById('helpMessage').value.trim();
-// 1. Validate Name
 if (name.length < 2) {
 showFormStatus(statusBox, 'Please enter your full name.', true);
 document.getElementById('custName').focus();
 return;
 }
-// 2. Validate Email Format (e.g., name@domain.com)
 const emailPattern = /^[^\s@]+@[^\s@]+.[^\s@]{2,}$/;
 if (!emailPattern.test(email)) {
 showFormStatus(statusBox, 'Please enter a valid email address (e.g., name@example.com).', true);
 document.getElementById('custEmail').focus();
 return;
 }
-// 3. Validate Phone Number Digits (South African 10-digit e.g. 0821234567 or +27821234567)
 const digitsOnly = phone.replace(/\D/g, '');
-const isValidLocalSA = /^0\d{9}$/.test(digitsOnly);       // 10 digits starting with 0
-const isValidIntlSA = /^27\d{9}$/.test(digitsOnly);      // 11 digits starting with 27
+const isValidLocalSA = /^0\d{9}$/.test(digitsOnly);
+const isValidIntlSA = /^27\d{9}$/.test(digitsOnly);
 if (!isValidLocalSA && !isValidIntlSA) {
 showFormStatus(statusBox, 'Please enter a valid 10-digit phone number (e.g., 0673509533 or +27673509533).', true);
 document.getElementById('custPhone').focus();
 return;
 }
-// 4. All checks passed -> Open WhatsApp
 openWhatsAppEnquiry({
 name,
 email,
