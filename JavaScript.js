@@ -1,4 +1,4 @@
-const WHATSAPP_NUM = '27673509533';
+const WHATSAPP_NUM = '+27 67 350 9533';
 
 const products = [
   ['Hip up and Butt Shakes.png', 'Weight Gain Shakes', 'Gain Weight', 200, 'Nutritional wellness shake to support healthy weight gain and body curve enhancement.'],
