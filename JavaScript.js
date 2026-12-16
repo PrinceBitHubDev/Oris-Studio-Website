@@ -115,7 +115,7 @@ $('enquiryForm')?.addEventListener('submit', e => {
   if (!/^(0|27)\d{9}$/.test(phone.replace(/\D/g, ''))) return setStatus('Please enter a valid 10-digit phone number (e.g. 0673509533).', true);
 
   const text = `Hello Oris Clinic and Aesthetics, I would like to submit an enquiry:\n\n*Name:* ${name}\n*Email:* ${email}\n*Phone:* ${phone}\n*Enquiry:* ${type}\n*Details:* ${msg}`;
-  window.open(`https://wa.me{WHATSAPP_NUM}?text=${encodeURIComponent(text)}`, '_blank');
+  window.open(`https://wa.me{27673509533}?text=${encodeURIComponent(text)}`, '_blank');
   setStatus('Opening WhatsApp to send your enquiry to Oris Clinic...', false);
   e.target.reset();
 });
